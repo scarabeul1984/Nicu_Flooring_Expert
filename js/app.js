@@ -10,12 +10,12 @@ const PRODUCTS = [
     text: 'The authentic beauty of real wood meets structural stability — stunning, sustainable floors that resist humidity changes. Ideal for Vancouver homes.' },
   { name: 'Luxury Vinyl Plank', photo: 'vinyl', tags: ['100% waterproof', 'Scratch-resistant'],
     text: 'The classic look of wood with unmatched resilience for kitchens, bathrooms, basements and high-traffic areas.' },
-  { name: 'Solid Hardwood', photo: 'samples', tags: ['Timeless', 'Refinishable'],
-    text: 'Classic solid oak, maple and walnut, installed and finished on site — a floor that can be refinished for generations.' },
+  { name: 'Cork (for Playrooms)', photo: 'samples', tags: ['Soft', 'Quiet', 'Warm'],
+    text: 'Soft, bouncy and whisper-quiet — cozy cork floors create a safe, magical space where little feet can explore.' },
   { name: 'Premium Laminate', photo: 'hero', tags: ['Cost-effective', 'Durable'],
     text: 'High-definition laminate with impressive durability and a stunning selection of visual styles for every budget.' },
-  { name: 'Hardwood Refinishing', photo: 'refinish', tags: ['Sanding', 'Staining', 'Restoration'],
-    text: 'Bring tired floors back to life: dust-controlled sanding, custom stain colours and durable protective finishes.' },
+  { name: 'Carpet Tile', photo: 'refinish', tags: ['Modular', 'Commercial'],
+    text: 'Durable, modular tiles ideal for offices and commercial spaces, with easy replacement and design flexibility.' },
   { name: 'Underlayment & Stairs', photo: 'samples', tags: ['Comfort', 'Sound reduction'],
     text: 'The essential layer beneath every great floor — moisture protection, sound reduction and comfort — plus matching stair nosings and trims.' },
 ];
@@ -71,9 +71,9 @@ document.getElementById('quoteForm').addEventListener('submit', e => {
   const subject = encodeURIComponent('Free flooring quote request — ' + f.get('name'));
   const body = encodeURIComponent(
     `Name: ${f.get('name')}\nContact: ${f.get('contact')}\n\nProject details:\n${f.get('details') || ''}`);
-  location.href = `mailto:contact@nicuparchetaru.ca?subject=${subject}&body=${body}`;
+  location.href = `mailto:studio@northshorefloors.ca?subject=${subject}&body=${body}`;
   document.getElementById('quoteNote').textContent =
-    'Your email app should open with the request ready to send. Prefer to talk? Call +1 (604) 555-0123.';
+    'Your email app should open with the request ready to send. Prefer to talk? Call +1 (778) 879-1463.';
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
