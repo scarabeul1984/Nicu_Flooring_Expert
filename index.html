@@ -1,329 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- 
-    ============================================
-    META TAGS DE SECURITATE
-    ============================================
-    Aceste taguri protejează site-ul împotriva atacurilor XSS, clickjacking și alte vulnerabilități.
-    -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self';">
-    <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-    
-    <!-- 
-    ============================================
-    META TAGS SEO
-    ============================================
-    Aceste taguri vor fi încărcate dinamic din config.json prin script.js
-    -->
-    <title>Nicu Doncila - Expert Flooring Specialist | Vancouver</title>
-    <meta name="description" content="Professional flooring installation, refinishing and maintenance services in Vancouver. Over 25 years of experience.">
-    <meta name="keywords" content="flooring Vancouver, hardwood installation, floor refinishing">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="alternate icon" type="image/x-icon" href="favicon.ico">
-    
-    <!-- 
-    ============================================
-    STILURI
-    ============================================
-    Folosim Google Fonts pentru fonturi profesionale și sigure (HTTPS)
-    -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nicu Doncila — Premium Flooring Installation & Refinishing | Vancouver</title>
+<meta name="description" content="Premium flooring installation, refinishing and maintenance in Vancouver, BC. Engineered hardwood, luxury vinyl plank, laminate and expert refinishing by Nicu Doncila, 25+ years of experience. Request a free quote.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://scarabeul1984.github.io/Nicu_Flooring_Expert/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nicu Doncila — Premium Flooring | Vancouver">
+<meta property="og:description" content="Engineered hardwood, luxury vinyl, laminate, installation and refinishing in Vancouver. 25+ years of craftsmanship.">
+<meta property="og:url" content="https://scarabeul1984.github.io/Nicu_Flooring_Expert/">
+<link rel="stylesheet" href="styles.css?v=premium-1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Nicu Doncila Flooring","description":"Premium flooring installation, refinishing and maintenance in Vancouver, BC.","telephone":"+1-604-555-0123","email":"contact@nicuparchetaru.ca","areaServed":"Vancouver, BC, Canada","address":{"@type":"PostalAddress","addressLocality":"Vancouver","addressRegion":"BC","addressCountry":"CA"},"openingHours":"Mo-Fr 08:00-18:00, Sa 09:00-14:00","knowsAbout":["Engineered hardwood installation","Luxury vinyl plank","Laminate flooring","Hardwood refinishing","Floor maintenance"]}
+</script>
 </head>
 <body>
-    <!-- 
-    ============================================
-    HEADER FIX
-    ============================================
-    Header-ul rămâne fix în partea de sus la scroll
-    -->
-    <header class="header" id="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <h1 id="master-name">Nicu Doncila</h1>
-                    <p class="tagline" id="master-location">Vancouver, Canada</p>
-                </div>
-                <nav class="nav" id="main-nav">
-                    <a href="#services" class="nav-link">Services</a>
-                    <a href="#about" class="nav-link">About</a>
-                    <a href="#gallery" class="nav-link">Gallery</a>
-                    <a href="#calculator" class="nav-link">Calculator</a>
-                    <a href="#contact" class="nav-link">Contact</a>
-                </nav>
-                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
+<header class="topbar">
+  <a class="brand" href="#top"><span class="brand-mark">N</span><span class="brand-text">NICU DONCILA<small>PREMIUM FLOORING · VANCOUVER</small></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#calculator">Estimate</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="btn btn-dark btn-call" href="tel:+16045550123">☎ +1 (604) 555-0123</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" data-photo="hero" alt="Bright living room with wide-plank engineered oak flooring">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow">VANCOUVER · 25+ YEARS OF CRAFTSMANSHIP</p>
+      <h1>Premium floors,<br>installed to last.</h1>
+      <p class="hero-sub">Engineered hardwood, luxury vinyl and laminate — supplied with expert advice, installed and refinished by Nicu Doncila.</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="#products">Explore flooring</a>
+        <a class="btn btn-outline" href="#contact">Request a free quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="section-head">
+      <p class="eyebrow dark">OUR PRODUCTS</p>
+      <h2>Flooring options, curated for durability & style</h2>
+      <p class="lead">Explore premium flooring options selected for everyday comfort, lasting beauty and honest value — with installation by a specialist, not a subcontractor.</p>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="quality">
+    <div class="quality-inner">
+      <p class="eyebrow">UNCOMPROMISING QUALITY</p>
+      <h2>Why homeowners choose Nicu</h2>
+      <div class="quality-grid">
+        <article><h3>Durability</h3><p>Floors engineered and installed to withstand busy homes, pets and daily wear — resisting dents, scratches and moisture.</p></article>
+        <article><h3>Effortless maintenance</h3><p>Water-resistant surfaces and artisanal finishes that stay pristine with simple care, year after year.</p></article>
+        <article><h3>Universal suitability</h3><p>From condos and family homes to rental properties and offices — the right floor for every space and budget.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-head">
+      <p class="eyebrow dark">SERVICES</p>
+      <h2>Complete service, consultation to completion</h2>
+    </div>
+    <div class="services-grid">
+      <article class="service"><span class="service-icon">🔨</span><h3>New Flooring Installation</h3><p>Professional installation of laminate, solid or engineered flooring for homes and apartments.</p><p class="price">From $2.32 / sq ft</p></article>
+      <article class="service"><span class="service-icon">✨</span><h3>Floor Refinishing</h3><p>Complete restoration of old flooring: sanding, staining and protective finish application.</p><p class="price">From $1.39 / sq ft</p></article>
+      <article class="service"><span class="service-icon">🔧</span><h3>Maintenance & Repairs</h3><p>Periodic maintenance, repair of damaged areas and touch-up refinishing.</p><p class="price">Quoted per project</p></article>
+      <article class="service"><span class="service-icon">💡</span><h3>Technical Consultation</h3><p>Professional advice for choosing the right flooring and planning your project.</p><p class="price">Free with every quote</p></article>
+    </div>
+    <p class="fineprint">Prices in CAD, labour and basic materials included; final price depends on flooring type, floor condition and project complexity.</p>
+  </section>
+
+  <section class="section alt" id="gallery">
+    <div class="section-head">
+      <p class="eyebrow dark">PROJECT GALLERY</p>
+      <h2>Before & after</h2>
+      <p class="lead">Real transformations completed by Nicu's team. Drag the slider to compare.</p>
+    </div>
+    <div class="ba-wrap">
+      <figure class="ba" data-ba>
+        <img src="images/proiect-1-dupa.jpg" alt="Flooring project after refinishing">
+        <div class="ba-before"><img src="images/proiect-1-inainte.jpg" alt="Flooring project before refinishing"></div>
+        <span class="ba-tag left">Before</span><span class="ba-tag right">After</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+      <figure class="ba" data-ba>
+        <img src="images/proiect-2-dupa.jpg" alt="Second flooring project after">
+        <div class="ba-before"><img src="images/proiect-2-inainte.jpg" alt="Second flooring project before"></div>
+        <span class="ba-tag left">Before</span><span class="ba-tag right">After</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="calculator">
+    <div class="calc-card">
+      <div>
+        <p class="eyebrow dark">PRICE CALCULATOR</p>
+        <h2>Estimate your project</h2>
+        <p class="lead">A quick ballpark in seconds. For an exact quote, send us photos of your current floor and approximate area.</p>
+      </div>
+      <form class="calc" id="calcForm">
+        <label>Service
+          <select id="calcService">
+            <option value="2.32">New flooring installation — $2.32/sq ft</option>
+            <option value="1.39">Floor refinishing — $1.39/sq ft</option>
+          </select>
+        </label>
+        <div class="calc-row">
+          <label>Length (ft)<input type="number" id="calcLength" min="0" step="0.1" value="16"></label>
+          <label>Width (ft)<input type="number" id="calcWidth" min="0" step="0.1" value="12"></label>
         </div>
-    </header>
+        <div class="calc-result"><span>Estimated cost</span><strong id="calcResult">$445 CAD</strong><small id="calcArea">192 sq ft</small></div>
+        <a class="btn btn-dark" href="#contact">Get my exact quote</a>
+      </form>
+    </div>
+  </section>
 
-    <!-- 
-    ============================================
-    SECȚIUNE HERO (PRESENTARE GENERALĂ)
-    ============================================
-    Prima secțiune vizibilă - prezentare impactantă
-    -->
-    <section class="hero" id="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h2 class="hero-title" id="hero-title">Expert Flooring Specialist with Over 25 Years Experience</h2>
-                <p class="hero-subtitle" id="hero-subtitle">Professional flooring installation, refinishing and maintenance services in Vancouver</p>
-                <div class="hero-image">
-                    <!-- 
-                    PLACEHOLDER IMAGE
-                    Replace with a real photo of the master or a representative project
-                    Recommended dimensions: 1200x600px
-                    -->
-                    <img src="images\hero-image.jpg" alt="Nicu Parchetaru - Expert Flooring" id="hero-image">
-                </div>
-                <a href="#contact" class="btn btn-primary" id="hero-cta">Request Free Quote</a>
-            </div>
-        </div>
-    </section>
+  <section class="section alt" id="about">
+    <div class="about-grid">
+      <img data-photo="refinish" alt="Craftsman refinishing a hardwood floor">
+      <div>
+        <p class="eyebrow dark">ABOUT</p>
+        <h2>About Nicu Doncila</h2>
+        <p class="lead">With over 25 years of experience in the flooring industry, Nicu Doncila brings professionalism and quality to every project — specialized in installation, refinishing and floor maintenance for homes and apartments in Vancouver and surrounding areas.</p>
+        <ul class="values">
+          <li>Superior quality in every project</li>
+          <li>Proven experience of over 25 years</li>
+          <li>Attention to detail and precise craftsmanship</li>
+          <li>Highest quality materials</li>
+          <li>Complete services from consultation to completion</li>
+        </ul>
+        <div class="stats"><div><strong>25+</strong><span>years experience</span></div><div><strong>Vancouver</strong><span>& surrounding areas</span></div><div><strong>100%</strong><span>craftsmanship</span></div></div>
+      </div>
+    </div>
+  </section>
 
-    <!-- 
-    ============================================
-    SECȚIUNE SERVICII
-    ============================================
-    Lista serviciilor oferite - se încarcă din config.json
-    -->
-    <section class="services" id="services">
-        <div class="container">
-            <h2 class="section-title">Our Services</h2>
-            <div class="services-grid" id="services-grid">
-                <!-- Services will be loaded dynamically from config.json -->
-            </div>
-        </div>
-    </section>
+  <section class="studio">
+    <img data-photo="samples" alt="Premium flooring samples">
+    <div class="studio-shade"></div>
+    <div class="studio-content">
+      <p class="eyebrow">EXPERIENCE THE QUALITY</p>
+      <h2>See samples in your own home</h2>
+      <p>Touch the textures and see the true tones of our premium flooring collection in your light, on your floor — book a free in-home consultation.</p>
+      <a class="btn btn-light" href="#contact">Book a free consultation</a>
+    </div>
+  </section>
 
-    <!-- 
-    ============================================
-    SECȚIUNE DESPRE MEȘTER
-    ============================================
-    Informații despre experiență, valori, locație
-    -->
-    <section class="about" id="about">
-        <div class="container">
-            <h2 class="section-title" id="about-title">About Nicu Parchetaru</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="about-description" id="about-description">
-                        With over 25 years of experience in the flooring industry, Nicu Parchetaru brings professionalism and quality to every project.
-                    </p>
-                    <div class="experience-badge">
-                        <span class="experience-years" id="experience-years">25+</span>
-                        <span class="experience-label">Years Experience</span>
-                    </div>
-                    <div class="values-list" id="values-list">
-                        <!-- Valorile vor fi încărcate dinamic din config.json -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section class="section" id="contact">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow dark">CONTACT</p>
+        <h2>Request a free quote</h2>
+        <p class="lead">Tell us about your project — flooring type, approximate area and a few photos of the current floor help us give you an accurate estimate fast.</p>
+        <ul class="contact-list">
+          <li>☎ <a href="tel:+16045550123">+1 (604) 555-0123</a></li>
+          <li>✉ <a href="mailto:contact@nicuparchetaru.ca">contact@nicuparchetaru.ca</a></li>
+          <li>📍 Vancouver, BC, Canada</li>
+          <li>🕗 Mon–Fri 8:00 AM – 6:00 PM · Sat 9:00 AM – 2:00 PM</li>
+        </ul>
+      </div>
+      <form class="quote" id="quoteForm">
+        <label>Name<input required name="name" autocomplete="name" placeholder="Your name"></label>
+        <label>Phone or email<input required name="contact" autocomplete="email" placeholder="How can we reach you?"></label>
+        <label>Project details<textarea name="details" rows="4" placeholder="e.g. Engineered oak, living room + hallway, approx. 450 sq ft, condo in Kitsilano"></textarea></label>
+        <button class="btn btn-dark" type="submit">Send request</button>
+        <p class="fineprint" id="quoteNote">Opens your email app with the request pre-filled.</p>
+      </form>
+    </div>
+  </section>
+</main>
 
-    <!-- 
-    ============================================
-    SECȚIUNE GALERIE
-    ============================================
-    Imagini înainte/după - placeholder-uri pentru moment
-    -->
-    <section class="gallery" id="gallery">
-        <div class="container">
-            <h2 class="section-title" id="gallery-title">Project Gallery</h2>
-            <p class="section-subtitle" id="gallery-subtitle">See the transformations completed by our team</p>
-            <div class="gallery-grid">
-                <!-- 
-                PLACEHOLDER GALLERY IMAGES
-                Replace with real project photos
-                Recommended dimensions: 800x600px
-                -->
-                <div class="gallery-item">
-                    <img src="images/proiect-1-inainte.jpg" alt="Flooring project before" class="gallery-image">
-                    <div class="gallery-overlay">
-                        <p class="gallery-label">Before</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="images/proiect-1-dupa.jpg" alt="Flooring project after" class="gallery-image">
-                    <div class="gallery-overlay">
-                        <p class="gallery-label">After</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="images/proiect-2-inainte.jpg" alt="Flooring project before" class="gallery-image">
-                    <div class="gallery-overlay">
-                        <p class="gallery-label">Before</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="images/proiect-2-dupa.jpg" alt="Flooring project after" class="gallery-image">
-                    <div class="gallery-overlay">
-                        <p class="gallery-label">After</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="brand-text light">NICU DONCILA<small>PREMIUM FLOORING · VANCOUVER</small></span>
+    <nav><a href="#products">Products</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+    <p>© <span id="year"></span> Nicu Doncila Flooring · Vancouver, BC</p>
+  </div>
+</footer>
 
-    <!-- 
-    ============================================
-    SECȚIUNE CALCULATOR PREȚ
-    ============================================
-    Calculator pentru estimarea costului proiectului
-    -->
-    <section class="calculator" id="calculator">
-        <div class="container">
-            <h2 class="section-title" id="calculator-title">Price Calculator</h2>
-            <p class="section-subtitle" id="calculator-subtitle">Estimate the cost of your project</p>
-            <div class="calculator-container">
-                <form class="calculator-form" id="calculator-form">
-                    <div class="form-group">
-                        <label for="service-type" id="service-type-label">Service type</label>
-                        <select id="service-type" name="service-type" class="form-input" required>
-                            <option value="installation">New Flooring Installation</option>
-                            <option value="refinishing">Floor Refinishing</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="unit" id="unit-label">Unit</label>
-                        <select id="unit" name="unit" class="form-input" required>
-                            <option value="sqm">Square meters (m²)</option>
-                            <option value="sqft">Square feet (sq ft)</option>
-                            <option value="inches">Square inches</option>
-                        </select>
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="length" id="length-label">Length</label>
-                            <input type="number" id="length" name="length" class="form-input" step="0.01" min="0" placeholder="e.g: 5.5" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="width" id="width-label">Width</label>
-                            <input type="number" id="width" name="width" class="form-input" step="0.01" min="0" placeholder="e.g: 4.0" required>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="custom-price" id="custom-price-label">Price per unit CAD (optional - leave empty for standard price)</label>
-                        <input type="number" id="custom-price" name="custom-price" class="form-input" step="0.01" min="0" placeholder="Leave empty for standard price">
-                    </div>
-
-                    <button type="submit" class="btn btn-primary" id="calculate-button">Calculate</button>
-                </form>
-
-                <div class="calculator-result" id="calculator-result" style="display: none;">
-                    <h3 id="result-label">Estimated cost</h3>
-                    <div class="result-details">
-                        <div class="result-item">
-                            <span class="result-label">Area:</span>
-                            <span class="result-value" id="result-area">-</span>
-                        </div>
-                        <div class="result-item">
-                            <span class="result-label">Price per unit:</span>
-                            <span class="result-value" id="result-price-per-unit">-</span>
-                        </div>
-                        <div class="result-item result-total">
-                            <span class="result-label">Total estimated cost:</span>
-                            <span class="result-value" id="result-total">-</span>
-                        </div>
-                    </div>
-                    <p class="result-note" id="result-note"></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 
-    ============================================
-    CONTACT SECTION
-    ============================================
-    Contact information only (form removed as requested)
-    -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <strong>Phone:</strong>
-                        <a href="tel:+16045550123" id="contact-phone">+1 (604) 555-0123</a>
-                    </div>
-                    <div class="contact-item">
-                        <strong>Email:</strong>
-                        <a href="mailto:contact@nicuparchetaru.ca" id="contact-email">contact@nicuparchetaru.ca</a>
-                    </div>
-                    <div class="contact-item">
-                        <strong>Location:</strong>
-                        <span id="contact-address">Vancouver, BC, Canada</span>
-                    </div>
-                    <div class="contact-item">
-                        <strong>Hours:</strong>
-                        <span id="contact-hours">Monday - Friday: 8:00 AM - 6:00 PM | Saturday: 9:00 AM - 2:00 PM</span>
-                    </div>
-                    <div class="social-links" id="social-links">
-                        <!-- Social links will be loaded dynamically from config.json -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 
-    ============================================
-    FOOTER
-    ============================================
-    Footer cu informații de contact și copyright
-    -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4 id="footer-master-name">Nicu Parchetaru</h4>
-                    <p id="footer-master-description">Expert flooring specialist with over 25 years experience</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <p id="footer-phone">+1 (604) 555-0123</p>
-                    <p id="footer-email">contact@nicuparchetaru.ca</p>
-                    <p id="footer-address">Vancouver, BC, Canada</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <a href="#services">Services</a>
-                    <a href="#about">About</a>
-                    <a href="#gallery">Gallery</a>
-                    <a href="#calculator">Calculator</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="current-year">2024</span> Nicu Parchetaru. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- 
-    ============================================
-    SCRIPTS
-    ============================================
-    Toate scripturile sunt în fișiere externe pentru securitate
-    -->
-    <script src="script.js"></script>
+<a class="dock-call" href="tel:+16045550123">☎ Call now</a>
+<script type="module" src="js/app.js?v=premium-1"></script>
 </body>
 </html>
